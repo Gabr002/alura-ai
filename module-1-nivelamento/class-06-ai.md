@@ -76,15 +76,37 @@ A Inteligência Artificial também é uma excelente aliada na depuração de có
 
 > "A IA pode ajudar a entender erros e levantar hipóteses, mas a investigação final precisa de você."
 
-Pedir pistas em vez de respostas prontas
- - Pedir perguntas-guia
-    - Peça a IA perguntas que te ajudem a pensar, não a resposta direta
- - Explicar antes de corrigir
+### 🕵️‍♀️ Peça Pistas, Não Respostas Prontas
+Em vez de pedir para a IA simplesmente te dar a solução, experimente:
+- **Pedir perguntas-guia:** Solicite que a IA faça perguntas que te ajudem a chegar na solução por conta própria (ex: *"Me dê uma dica do que investigar primeiro, sem me dar a resposta."*).
+- **Explicar antes de corrigir:** Descreva sua lógica para a IA antes de pedir a correção.
 
+---
 
- CUIDADOS COM RESPOSTAS DA IA
- - Pode gerar código que não funciona.
- - Pode inventar funções ou recursos
- - Pode ignorar casos importantes
- - Pode sugerir soluções inseguras
- - Pode explicar algo de forma convincente, mas incorreta.
+## ⚠️ Cuidados com as Respostas da IA
+
+> [!CAUTION]
+> As IAs podem errar (e erram com frequência). Nunca confie cegamente nas respostas geradas.
+
+Fique muito atento(a) porque a IA:
+- Pode gerar código que **não funciona**.
+- Pode **inventar (alucinar)** funções, bibliotecas ou recursos que não existem.
+- Pode ignorar **casos de uso importantes** ou regras de negócio do seu projeto.
+- Pode sugerir soluções **inseguras** ou com vulnerabilidades.
+- Pode explicar conceitos de forma extremamente convincente, porém **incorreta**.
+---
+
+## 📚 Como Estudar com IA de Forma Saudável
+
+Para garantir que você está aprendendo de verdade e não apenas terceirizando o seu raciocínio, siga estas práticas:
+
+- **1. Tente antes de perguntar:** Esforce-se para resolver o problema sozinho(a) antes de recorrer à IA.
+- **2. Use para entender (não só para resolver):**
+  - Peça para a IA explicar de formas diferentes caso não tenha entendido de primeira.
+  - Solicite exemplos práticos ou analogias.
+  - Peça para ela explicar um bloco de código de forma simplificada, linha por linha.
+- **3. Reescreva com suas palavras:** Ao obter uma solução, reproduza-a digitando você mesmo(a) e aplicando sua própria lógica, **sem copiar e colar**.
+- **4. Pratique sem IA:** Reserve momentos de prática totalmente independentes para fixar e validar o que você aprendeu.
+
+> [!TIP]
+> "O melhor uso da IA é aquele que **aumenta a sua autonomia**, e não a sua dependência."
